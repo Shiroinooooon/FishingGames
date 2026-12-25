@@ -1,6 +1,6 @@
 #pragma once
 
-//’Ş‚è‚ÌƒV[ƒ“‚ÌˆÚ“®ƒL[‚ğ—ñ‹“‚·‚é
+//é‡£ã‚Šã®ã‚·ãƒ¼ãƒ³ã®ç§»å‹•ã‚­ãƒ¼ã‚’åˆ—æŒ™ã™ã‚‹
 enum K_KIND
 {
 	LEFT_KEY,
@@ -8,7 +8,7 @@ enum K_KIND
 };
 
 
-//ƒAƒjƒ[ƒVƒ‡ƒ“‚Ìí—Ş
+//ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®ç¨®é¡
 enum P_ANIM_KIND
 {
 	IDLE,
@@ -20,7 +20,7 @@ enum P_ANIM_KIND
 	ALL,
 };
 
-//ƒXƒLƒ‹‚Ì”Ô†‚ğ—ñ‹“‚·‚é
+//ã‚¹ã‚­ãƒ«ã®ç•ªå·ã‚’åˆ—æŒ™ã™ã‚‹
 enum S_KIND
 {
 	S_1,
@@ -32,10 +32,10 @@ enum S_KIND
 class CHARA
 {
 public:
-	//ƒvƒŒƒCƒ„[‚Ì–¼‘O
-	std::string name = "‚ ‚È‚½";
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®åå‰
+	std::string name = "ã‚ãªãŸ";
 
-	//ƒoƒgƒ‹ƒXƒe[ƒ^ƒX
+	//ãƒãƒˆãƒ«ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹
 	int hp = 20;
 	int power = 4;
 	int shield = 2;
@@ -43,153 +43,153 @@ public:
 	int experience;
 };
 
-//ƒvƒŒƒCƒ„[‚ÌƒXƒe[ƒ^ƒX‚ğİ’è‚·‚é
+//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ã‚’è¨­å®šã™ã‚‹
 
 
-//‘Ò‹@ó‘Ô‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‚ÌƒpƒX
+//å¾…æ©ŸçŠ¶æ…‹ã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®ãƒ‘ã‚¹
 extern std::string IdleAnim[8] = { "Image/IdleFolder/idle_1.png", "Image/IdleFolder/idle_2.png", "Image/IdleFolder/idle_3.png", "Image/IdleFolder/idle_4.png",
 								 "Image/IdleFolder/idle_5.png", "Image/IdleFolder/idle_6.png", "Image/IdleFolder/idle_7.png", "Image/IdleFolder/idle_8.png" };
-//‚R‚Â‚Ì’Ş‚è‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‰æ‘œ‚Ì‚¤‚¿‚Ìˆê‚Â–Ú¨ƒEƒL‚ğ“Š‚°‚éƒAƒjƒ[ƒVƒ‡ƒ“‚Ì‰æ‘œ
+//ï¼“ã¤ã®é‡£ã‚Šã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ç”»åƒã®ã†ã¡ã®ä¸€ã¤ç›®â†’ã‚¦ã‚­ã‚’æŠ•ã’ã‚‹ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®ç”»åƒ
 extern std::string FishingInAnim[15] = { "Image/FishingInFolder/I_fising_1.png","Image/FishingInFolder/I_fising_2.png", "Image/FishingInFolder/I_fising_3.png", "Image/FishingInFolder/I_fising_4.png",
 									 "Image/FishingInFolder/I_fising_5.png", "Image/FishingInFolder/I_fising_6.png", "Image/FishingInFolder/I_fising_7.png", "Image/FishingInFolder/I_fising_8.png",
 									 "Image/FishingInFolder/I_fising_9.png", "Image/FishingInFolder/I_fising_10.png", "Image/FishingInFolder/I_fising_11.png", "Image/FishingInFolder/I_fising_12.png",
 									 "Image/FishingInFolder/I_fising_13.png", "Image/FishingInFolder/I_fising_14.png", "Image/FishingInFolder/I_fising_15.png", };
-//‚Q‚Â–Ú¨’Ş‚èó‘Ô‚Ì‘Ò‹@ƒAƒjƒ[ƒVƒ‡ƒ“
+//ï¼’ã¤ç›®â†’é‡£ã‚ŠçŠ¶æ…‹ã®å¾…æ©Ÿã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³
 extern std::string FishingWaitAnim[9] = { "Image/FishingWaitFolder/W_fishing_1.png","Image/FishingWaitFolder/W_fishing_2.png", "Image/FishingWaitFolder/W_fishing_3.png", "Image/FishingWaitFolder/W_fishing_4.png",
 									 "Image/FishingWaitFolder/W_fishing_5.png", "Image/FishingWaitFolder/W_fishing_6.png", "Image/FishingWaitFolder/W_fishing_7.png", "Image/FishingWaitFolder/W_fishing_8.png",
 									 "Image/FishingWaitFolder/W_fishing_9.png" };
-//‚R‚Â–Ú¨’Ş‚è‚ğˆø‚«ã‚°‚éƒAƒjƒ[ƒVƒ‡ƒ“
+//ï¼“ã¤ç›®â†’é‡£ã‚Šã‚’å¼•ãä¸Šã’ã‚‹ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³
 extern std::string FishingOutAnim[10] = { "Image/FishingOutFolder/O_fishing_1.png","Image/FishingOutFolder/O_fishing_2.png", "Image/FishingOutFolder/O_fishing_3.png", "Image/FishingOutFolder/O_fishing_4.png",
 									 "Image/FishingOutFolder/O_fishing_5.png", "Image/FishingOutFolder/O_fishing_6.png", "Image/FishingOutFolder/O_fishing_7.png", "Image/FishingOutFolder/O_fishing_8.png",
 									 "Image/FishingOutFolder/O_fishing_9.png", "Image/FishingOutFolder/O_fishing_10.png" };
 
-//•à‚«‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‚Ì‰æ‘œ
+//æ­©ãã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®ç”»åƒ
 extern std::string WalkAnim[8] = { "Image/WalkingFolder/wait_1.png","Image/WalkingFolder/wait_2.png", "Image/WalkingFolder/wait_3.png", "Image/WalkingFolder/wait_4.png",
 									 "Image/WalkingFolder/wait_5.png", "Image/WalkingFolder/wait_6.png", "Image/WalkingFolder/wait_7.png","Image/WalkingFolder/wait_8.png" };
-//ƒXƒe[ƒ^ƒX‰æ–Ê‚Åg‚¤¨‚Ì‰æ‘œ
+//ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ç”»é¢ã§ä½¿ã†â†’ã®ç”»åƒ
 extern std::string ArrowGraphAnim = { "Image/Arrow/ArrowImage.png" };
 
-extern int ArrowLoadGraph;	//–îˆó‚Ì‰æ‘œ‚ğƒ[ƒh‚·‚é
+extern int ArrowLoadGraph;	//çŸ¢å°ã®ç”»åƒã‚’ãƒ­ãƒ¼ãƒ‰ã™ã‚‹
 
-//ƒvƒŒƒCƒ„[‚ÌƒNƒ‰ƒXFCHARA‚ğŒp³‚µ‚Ä‚¢‚é
+//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®ã‚¯ãƒ©ã‚¹ï¼šCHARAã‚’ç¶™æ‰¿ã—ã¦ã„ã‚‹
 class Player : public CHARA
 {
 private:
-	const int WHITE = GetColor(255, 255, 255);	//”’F‚ÌƒJƒ‰[‚ğ•Û‘¶
+	const int WHITE = GetColor(255, 255, 255);	//ç™½è‰²ã®ã‚«ãƒ©ãƒ¼ã‚’ä¿å­˜
 
-	const int ArrowPosY_Length = 14;	//–îˆó‚Ì‚xÀ•W‚Ì”z—ñ‚ÌêŠ‚ğ‰Šú’l‚Æ‚µ‚ÄéŒ¾
-	const int ArrowPosX_Length = 2;	//–îˆó‚Ì‚wÀ•W‚Ì”z—ñ‚ÌêŠ‚ğ‰Šú’l‚Æ‚µ‚ÄéŒ¾
-	const int SkillArrowLength = 3;	//–îˆó‚ÌƒXƒLƒ‹‚ÌÀ•W‚Ì”z—ñ‚ÌêŠ‚ğ‰Šú’l‚Æ‚µ‚ÄéŒ¾
+	const int ArrowPosY_Length = 14;	//çŸ¢å°ã®ï¼¹åº§æ¨™ã®é…åˆ—ã®å ´æ‰€ã‚’åˆæœŸå€¤ã¨ã—ã¦å®£è¨€
+	const int ArrowPosX_Length = 2;	//çŸ¢å°ã®ï¼¸åº§æ¨™ã®é…åˆ—ã®å ´æ‰€ã‚’åˆæœŸå€¤ã¨ã—ã¦å®£è¨€
+	const int SkillArrowLength = 3;	//çŸ¢å°ã®ã‚¹ã‚­ãƒ«ã®åº§æ¨™ã®é…åˆ—ã®å ´æ‰€ã‚’åˆæœŸå€¤ã¨ã—ã¦å®£è¨€
 protected:
-	//‚»‚ê‚¼‚ê‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‚Ì‰æ‘œ‚Ì”
+	//ãã‚Œãã‚Œã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®ç”»åƒã®æ•°
 	const int AnimPageCount[5] = { 8, 15,  9, 10, 8 };
-	//Ÿ‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‰æ‘œ‚ÉˆÚ‚éƒN[ƒ‹ƒ^ƒCƒ€
+	//æ¬¡ã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ç”»åƒã«ç§»ã‚‹ã‚¯ãƒ¼ãƒ«ã‚¿ã‚¤ãƒ 
 	const float AnimCoolTime = 4.0f;
-	//ƒXƒe[ƒ^ƒX‰æ–Ê‚Ì¨‰æ‘œ‚ÌYÀ•W
+	//ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ç”»é¢ã®â†’ç”»åƒã®Yåº§æ¨™
 	const float ArrowPosY[15] = { 89, 119, 149, 179, 300, 330, 360, 390, 420, 450, 480, 510, 540, 570, 600 };
-	//ƒXƒe[ƒ^ƒX‰æ–Ê‚Ì¨‰æ‘œ‚ÌXÀ•W
+	//ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ç”»é¢ã®â†’ç”»åƒã®Xåº§æ¨™
 	const float ArrowPosX[2] = { 30, 230 };
-	//ƒXƒe[ƒ^ƒX‰æ–Ê‚ÌƒXƒLƒ‹‘I‘ğ‚Ì¨‰æ‘œ‚ÌˆÊ’u
+	//ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ç”»é¢ã®ã‚¹ã‚­ãƒ«é¸æŠæ™‚ã®â†’ç”»åƒã®ä½ç½®
 	const float SkillPosX[3] = { 195, 215, 235 };
-	//ƒLƒƒƒ‰ƒNƒ^[‚ÌˆÚ“®‘¬“x
+	//ã‚­ãƒ£ãƒ©ã‚¯ã‚¿ãƒ¼ã®ç§»å‹•é€Ÿåº¦
 	const float PlayerWalkSpeed = 1.0f;
-	int AnimCount = 0;	//Œ»İ‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‚Ì”
-	float IdleCoolTime = 0;	//Ÿ‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‚És‚­ƒN[ƒ‹ƒ^ƒCƒ€
+	int AnimCount = 0;	//ç¾åœ¨ã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®æ•°
+	float IdleCoolTime = 0;	//æ¬¡ã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã«è¡Œãã‚¯ãƒ¼ãƒ«ã‚¿ã‚¤ãƒ 
 	
 
 	
 	
-	int NowArrowPosY = 0;	//–îˆó‚Ì‰æ‘œ‚Ì‚xÀ•W‚ğ•Ï”‚Æ‚µ‚ÄéŒ¾
-	int NowArrowPosX = 0;	//–îˆó‚Ì‰æ‘œ‚Ì‚wÀ•W‚ğ•Ï”‚Æ‚µ‚ÄéŒ¾
-	int NowSkillArrowPosY = 0;	//ƒXƒLƒ‹‚ğ‘I‘ğ‚µ‚½‚Æ‚«‚Ì–îˆó‚Ì‚xÀ•W‚ğéŒ¾
-	char StateOldArrowKey;	//ƒXƒe[ƒ^ƒX‚Ì–îˆóƒL[‚ğˆê“I‚É•Û‘¶‚·‚é‚½‚ß‚Ì•Ï”
+	int NowArrowPosY = 0;	//çŸ¢å°ã®ç”»åƒã®ï¼¹åº§æ¨™ã‚’å¤‰æ•°ã¨ã—ã¦å®£è¨€
+	int NowArrowPosX = 0;	//çŸ¢å°ã®ç”»åƒã®ï¼¸åº§æ¨™ã‚’å¤‰æ•°ã¨ã—ã¦å®£è¨€
+	int NowSkillArrowPosY = 0;	//ã‚¹ã‚­ãƒ«ã‚’é¸æŠã—ãŸã¨ãã®çŸ¢å°ã®ï¼¹åº§æ¨™ã‚’å®£è¨€
+	char StateOldArrowKey;	//ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ã®çŸ¢å°ã‚­ãƒ¼ã‚’ä¸€æ™‚çš„ã«ä¿å­˜ã™ã‚‹ãŸã‚ã®å¤‰æ•°
 
 	
 
-	bool isSkillSelect = false;	//Œ»İƒXƒLƒ‹‚ğ‘I‘ğ’†‚Å‚ ‚é‚©‚Ç‚¤‚©‚ğƒtƒ‰ƒO‚ÅŒŸ’m‚·‚é
+	bool isSkillSelect = false;	//ç¾åœ¨ã‚¹ã‚­ãƒ«ã‚’é¸æŠä¸­ã§ã‚ã‚‹ã‹ã©ã†ã‹ã‚’ãƒ•ãƒ©ã‚°ã§æ¤œçŸ¥ã™ã‚‹
 
-	//Œˆ’è‚µ‚½ƒXƒLƒ‹‚ª‚·‚Å‚É“–‚Ä‚Í‚Ü‚Á‚Ä‚¢‚éê‡‚É—§‚Âƒtƒ‰ƒO
+	//æ±ºå®šã—ãŸã‚¹ã‚­ãƒ«ãŒã™ã§ã«å½“ã¦ã¯ã¾ã£ã¦ã„ã‚‹å ´åˆã«ç«‹ã¤ãƒ•ãƒ©ã‚°
 	bool isSkillSameFlag = false;
-	//ƒ|ƒCƒ“ƒ^[‚ª¦‚µ‚½ƒXƒLƒ‹—“‚ÌÀ•W‚ğˆê“I‚É•Û‘¶‚µ‚Ä‚¨‚­‚½‚ß‚Ì•Ï”
+	//ãƒã‚¤ãƒ³ã‚¿ãƒ¼ãŒç¤ºã—ãŸã‚¹ã‚­ãƒ«æ¬„ã®åº§æ¨™ã‚’ä¸€æ™‚çš„ã«ä¿å­˜ã—ã¦ãŠããŸã‚ã®å¤‰æ•°
 	int SkillPosSave;
 	
-	//‘Ò‹@ó‘Ô‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‚ÌƒpƒX
+	//å¾…æ©ŸçŠ¶æ…‹ã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®ãƒ‘ã‚¹
 	std::string IdleAnimPath[8];
-	//‚R‚Â‚Ì’Ş‚è‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‰æ‘œ‚Ì‚¤‚¿‚Ìˆê‚Â–Ú¨ƒEƒL‚ğ“Š‚°‚éƒAƒjƒ[ƒVƒ‡ƒ“‚Ì‰æ‘œ
+	//ï¼“ã¤ã®é‡£ã‚Šã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ç”»åƒã®ã†ã¡ã®ä¸€ã¤ç›®â†’ã‚¦ã‚­ã‚’æŠ•ã’ã‚‹ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®ç”»åƒ
 	std::string FishingInAnimPath[15];
-	//‚Q‚Â–Ú¨’Ş‚èó‘Ô‚Ì‘Ò‹@ƒAƒjƒ[ƒVƒ‡ƒ“
+	//ï¼’ã¤ç›®â†’é‡£ã‚ŠçŠ¶æ…‹ã®å¾…æ©Ÿã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³
 	std::string FishingWaitAnimPath[9];
-	//‚R‚Â–Ú¨’Ş‚è‚ğˆø‚«ã‚°‚éƒAƒjƒ[ƒVƒ‡ƒ“
+	//ï¼“ã¤ç›®â†’é‡£ã‚Šã‚’å¼•ãä¸Šã’ã‚‹ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³
 	std::string FishingOutAnimPath[10];
-	//•à‚«‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‚Ì‰æ‘œ
+	//æ­©ãã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®ç”»åƒ
 	std::string WalkAnimPath[8];
-	//ƒXƒe[ƒ^ƒX‰æ–Ê‚Åg‚¤¨‚Ì‰æ‘œ
+	//ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ç”»é¢ã§ä½¿ã†â†’ã®ç”»åƒ
 	std::string ArrowGraphPath;
 
 	
 	
 	
 public:
-	//Œ»İ‚ÌƒvƒŒƒCƒ„[‚ÌÀ•W
+	//ç¾åœ¨ã®ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®åº§æ¨™
 	VECTOR pos;
-	//ƒvƒŒƒCƒ„[‚ÌŠg‘å—¦‚ğéŒ¾‚·‚é
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®æ‹¡å¤§ç‡ã‚’å®£è¨€ã™ã‚‹
 	float ScaleRate = 2.0f;
-	//ƒvƒŒƒCƒ„[‚Ì‰ñ“]—¦‚ğéŒ¾‚·‚é
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®å›è»¢ç‡ã‚’å®£è¨€ã™ã‚‹
 	float RotateRate = 0;
-	//ƒvƒŒƒCƒ„[‚Ì‚»‚ê‚¼‚ê‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‚ªI‚í‚Á‚½‚Æ‚«‚É—§‚Âƒtƒ‰ƒO
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®ãã‚Œãã‚Œã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ãŒçµ‚ã‚ã£ãŸã¨ãã«ç«‹ã¤ãƒ•ãƒ©ã‚°
 	bool isAnimEnd = false;
-	//Œ»İ‚ÌƒvƒŒƒCƒ„[‚Ìó‘Ô
+	//ç¾åœ¨ã®ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®çŠ¶æ…‹
 	int state;
-	//Œ»İ‘•”õ‚µ‚Ä‚¢‚éƒXƒLƒ‹
-	std::string skill[3]
+	//ç¾åœ¨è£…å‚™ã—ã¦ã„ã‚‹ã‚¹ã‚­ãƒ«
+	std::string skill[3];
 
-	int AnimLoadGraph[(int)ALL][20];	//ƒAƒjƒ[ƒVƒ‡ƒ“‚Ìƒ[ƒh•Ï”‚ğ”z—ñ‰»
+	int AnimLoadGraph[(int)ALL][20];	//ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®ãƒ­ãƒ¼ãƒ‰å¤‰æ•°ã‚’é…åˆ—åŒ–
 
 	
-	//Œ»İ‚Á‚Ä‚¢‚éƒXƒLƒ‹
+	//ç¾åœ¨æŒã£ã¦ã„ã‚‹ã‚¹ã‚­ãƒ«
 	std::string skillList[20];
 
-	//ƒXƒLƒ‹‚ª‚Ä‚éÅ‘å”‚ğéŒ¾‚·‚é
+	//ã‚¹ã‚­ãƒ«ãŒæŒã¦ã‚‹æœ€å¤§æ•°ã‚’å®£è¨€ã™ã‚‹
 	int skillListLength = 20;
-	//ƒvƒŒƒCƒ„[‚Ì‰æ‘œ‚ğƒ[ƒh‚·‚é‚½‚ß‚ÌŠÖ”
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®ç”»åƒã‚’ãƒ­ãƒ¼ãƒ‰ã™ã‚‹ãŸã‚ã®é–¢æ•°
 	void GetAnimLoadGraph(float SCREEN_X, float SCREEN_Y);
-	//’Ş‚è‚ÌƒV[ƒ“‚Åg‚í‚ê‚éŠÖ”‚ğéŒ¾‚·‚éêŠ
+	//é‡£ã‚Šã®ã‚·ãƒ¼ãƒ³ã§ä½¿ã‚ã‚Œã‚‹é–¢æ•°ã‚’å®£è¨€ã™ã‚‹å ´æ‰€
 	void PlayerManagerMesod(GameSystem &System);
-	//ƒvƒŒƒCƒ„[‚ÌƒL[ƒ{[ƒh‚ğŠÇ—‚·‚éŠÖ”
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®ã‚­ãƒ¼ãƒœãƒ¼ãƒ‰ã‚’ç®¡ç†ã™ã‚‹é–¢æ•°
 	void PlayerKeyMesod(GameSystem &System);
-	//ƒvƒŒƒCƒ„[‚Ìó‘Ô‚ğŠÇ—‚·‚éŠÖ”
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®çŠ¶æ…‹ã‚’ç®¡ç†ã™ã‚‹é–¢æ•°
 	void PlayerStateMesod(GameSystem& System);
-	//ƒvƒŒƒCƒ„[‚Ì“–‚½‚è”»’è‚ğŠÇ—‚·‚éŠÖ”
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®å½“ãŸã‚Šåˆ¤å®šã‚’ç®¡ç†ã™ã‚‹é–¢æ•°
 	void PlayerOnCollisionMesod(GameSystem& System);
-	//ƒvƒŒƒCƒ„[‚Ìd—Í‚ğŠÇ—‚µ‚Ä‚¢‚éŠÖ”
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®é‡åŠ›ã‚’ç®¡ç†ã—ã¦ã„ã‚‹é–¢æ•°
 	void PlayerRigidbodyMesod(GameSystem& System);
-	//ƒEƒL‚Æ…–Ê‚Ì“–‚½‚è”»’è‚ğŠÇ—‚·‚éŠÖ”
+	//ã‚¦ã‚­ã¨æ°´é¢ã®å½“ãŸã‚Šåˆ¤å®šã‚’ç®¡ç†ã™ã‚‹é–¢æ•°
 	void FishingColliderMesod(GameSystem& System);
-	//ƒEƒL‚É‹›‚ªH‚¢‚Â‚¢‚½‚Æ‚«‚ğŠÇ—‚·‚éŠÖ”
+	//ã‚¦ã‚­ã«é­šãŒé£Ÿã„ã¤ã„ãŸã¨ãã‚’ç®¡ç†ã™ã‚‹é–¢æ•°
 	void FishingHitMesod(GameSystem& System);
-	//‚¤‚Ü‚­’Ş‚è‚ ‚°‚½‚Æ‚«‚ÉÀs‚³‚ê‚éŠÖ”
+	//ã†ã¾ãé‡£ã‚Šã‚ã’ãŸã¨ãã«å®Ÿè¡Œã•ã‚Œã‚‹é–¢æ•°
 	void FishingPerfectMesod(GameSystem& System);
 
-	//ƒvƒŒƒCƒ„[‚ÌƒAƒjƒ[ƒVƒ‡ƒ“‘S‘Ì‚ğ’S‚¤ŠÖ”
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³å…¨ä½“ã‚’æ‹…ã†é–¢æ•°
 	void PlayerAnim(int state, bool isLoop, bool isActive, bool isInversion);
 
-	//ƒV[ƒ“‚É‚æ‚Á‚Ä‚Ì‘€ì‚ğŠÇ—‚·‚éŠÖ”
+	//ã‚·ãƒ¼ãƒ³ã«ã‚ˆã£ã¦ã®æ“ä½œã‚’ç®¡ç†ã™ã‚‹é–¢æ•°
 	void StateSceneOperation(GameSystem &System);
-	//ƒXƒe[ƒ^ƒX‰æ–Ê‚Ìˆê——‚ğ•\¦‚·‚é‚½‚ß‚ÌŠÖ”
+	//ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ç”»é¢ã®ä¸€è¦§ã‚’è¡¨ç¤ºã™ã‚‹ãŸã‚ã®é–¢æ•°
 	void StateWriteMesod();
 
-	//ƒLƒƒƒ‰ƒNƒ^[‚Ìó‘Ô‚ğŠÇ—‚·‚éŠÖ”
+	//ã‚­ãƒ£ãƒ©ã‚¯ã‚¿ãƒ¼ã®çŠ¶æ…‹ã‚’ç®¡ç†ã™ã‚‹é–¢æ•°
 	void StateManagerMesod();
 
 
-	//ƒvƒŒƒCƒ„[‚ÌƒpƒX‚ğ‘ã“ü‚·‚é‚½‚ß‚ÌƒRƒ“ƒXƒgƒ‰ƒNƒ^
+	//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®ãƒ‘ã‚¹ã‚’ä»£å…¥ã™ã‚‹ãŸã‚ã®ã‚³ãƒ³ã‚¹ãƒˆãƒ©ã‚¯ã‚¿
 	Player();
 };
 
 
 Player::Player()
 {
-	//•Ï”‚Ì‰Šú‰»‚ğs‚¤
+	//å¤‰æ•°ã®åˆæœŸåŒ–ã‚’è¡Œã†
 	for (int i = 0; i < 5; i++)
 	{
 		for (int j = 0; j < 20; j++)
@@ -197,7 +197,7 @@ Player::Player()
 			AnimLoadGraph[i][j] = NULL;
 		}
 	}
-	//ƒAƒjƒ[ƒVƒ‡ƒ“‚Ìƒf[ƒ^‚ğ‘ã“ü‚µA‰Šú‰»‚·‚é
+	//ã‚¢ãƒ‹ãƒ¡ãƒ¼ã‚·ãƒ§ãƒ³ã®ãƒ‡ãƒ¼ã‚¿ã‚’ä»£å…¥ã—ã€åˆæœŸåŒ–ã™ã‚‹
 	for (int i = 0; i < AnimPageCount[0]; i++) IdleAnimPath[i] = IdleAnim[i];
 	for (int i = 0; i < AnimPageCount[1]; i++) FishingInAnimPath[i] = FishingInAnim[i];
 	for (int i = 0; i < AnimPageCount[2]; i++) FishingWaitAnimPath[i] = FishingWaitAnim[i];
@@ -207,6 +207,6 @@ Player::Player()
 	ArrowGraphPath = ArrowGraphAnim;
 }
 
-//extern‚ğw’èq‚É‚¨‚¢‚ÄA“ñ‚Â–Ú‚Ì.cpp‚ğ”z’u‚µ‚½‚Æ‚«‚É•Ï”‚Ìd•¡‚É‚æ‚éƒGƒ‰[‚ğ–h‚®
-extern Player player;  //¡‰ñ‚ÌƒQ[ƒ€‘S‘Ì‚Ì’S‚¤ƒvƒŒƒCƒ„[ƒf[ƒ^
+//externã‚’æŒ‡å®šå­ã«ãŠã„ã¦ã€äºŒã¤ç›®ã®.cppã‚’é…ç½®ã—ãŸã¨ãã«å¤‰æ•°ã®é‡è¤‡ã«ã‚ˆã‚‹ã‚¨ãƒ©ãƒ¼ã‚’é˜²ã
+extern Player player;  //ä»Šå›ã®ã‚²ãƒ¼ãƒ å…¨ä½“ã®æ‹…ã†ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ãƒ‡ãƒ¼ã‚¿
 
